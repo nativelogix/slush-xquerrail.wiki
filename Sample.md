@@ -83,11 +83,11 @@ Reload XQuerrail application: ```http://${host}:${port}/initialize```
 ### Validate new controller (from list action)
 http://${host}:${port}/authors/list.xml
 
-### Run XRay tests
+### Run XRay tests (unit test for model)
 XRay unit test has been generated in src/test/xray/author-test.xqy
 It can be executed from this url: http://${host}:${port}/xray
 
-### Run Mocha tests
+### Run Mocha tests (unit test for controller)
 Mocha test has been generated in src/test/mocha/test/author-test.js
 It can be executed from the command line: ```gulp mocha```   
 
@@ -96,7 +96,7 @@ Pre-configure build script is available (perfect for CI)
 Just run ```gulp test```
 
 ## Create complex model  
-
+List of supported [data types](https://github.com/nativelogix/slush-xquerrail/wiki/Specifications#property-shortcuts)  
 Create a manuscript model with 6 fields:  
 - id (unique identifier auto-generated)  
 - title  
