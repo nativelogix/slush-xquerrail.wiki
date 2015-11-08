@@ -80,12 +80,12 @@ email will be the key.
 
 Deploy updated domain model: ```cd roxy && ./ml local deploy modules && cd ..```
 
-Reload XQuerrail application: ```http://${host}:${port}/initialize```
+Reload XQuerrail application: ```http://${host}:${port}/initialize```  
 Or use the custom Roxy command:  
-```cd roxy && ./ml local initialize_xquerrail && cd ..```
+```cd roxy && ./ml local initialize_xquerrail && cd ..```  
 
-Generate indexes require by the application domain:
-```cd roxy && ./ml local build_indexes && cd ..```
+Generate indexes require by the application domain:  
+```cd roxy && ./ml local build_indexes && cd ..```  
 
 ### Validate new controller (from list action)
 http://${host}:${port}/authors/list.xml
@@ -128,9 +128,9 @@ id will be the key.
 ? Continue? Yes  
 
 ### Reload application and create indexes  
-```cd roxy && ./ml local deploy modules && cd ..```
-```cd roxy && ./ml local initialize_xquerrail && cd ..```
-```cd roxy && ./ml local build_indexes && cd ..```
+```cd roxy && ./ml local deploy modules && cd ..```  
+```cd roxy && ./ml local initialize_xquerrail && cd ..```  
+```cd roxy && ./ml local build_indexes && cd ..```  
 
 ### Test from the APIS  
 Create a new entity  
