@@ -52,6 +52,8 @@ Take a look at Roxy documentation https://github.com/marklogic/roxy to get more 
 
 ### Validation  
 This url will initialize XQuerrail ```http://${host}:${port}/initialize```  
+Or use the custom Roxy command:  
+```cd roxy && ./ml local initialize_xquerrail && cd ..```
 
 Inspect the application definition ```http://${host}:${port}/applications/get.xml``` 
 
@@ -79,6 +81,11 @@ email will be the key.
 Deploy updated domain model: ```cd roxy && ./ml local deploy modules && cd ..```
 
 Reload XQuerrail application: ```http://${host}:${port}/initialize```
+Or use the custom Roxy command:  
+```cd roxy && ./ml local initialize_xquerrail && cd ..```
+
+Generate indexes require by the application domain:
+```cd roxy && ./ml local build_indexes && cd ..```
 
 ### Validate new controller (from list action)
 http://${host}:${port}/authors/list.xml
@@ -120,13 +127,10 @@ id will be the key.
 ? Create Mocha tests? Yes  
 ? Continue? Yes  
 
-### Create indexes
-Slush generator does not support yet automatic creation of indexes.  
-Element range index:  
-- scalar type: string  
-- namespace uri: http://xquerrail.com/application  
-- localname: email  
-- collation: http://marklogic.com/collation/codepoint  
+### Reload application and create indexes  
+```cd roxy && ./ml local deploy modules && cd ..```
+```cd roxy && ./ml local initialize_xquerrail && cd ..```
+```cd roxy && ./ml local build_indexes && cd ..```
 
 ### Test from the APIS  
 Create a new entity  
