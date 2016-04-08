@@ -136,4 +136,4 @@ id will be the key.
 Create a new entity  
 ```curl --anyauth --user public/admin:secret -XPOST 192.168.1.99:9200/authors/create.xml -H 'Content-Type: application/xml' --data '<author xmlns="http://xquerrail.com/application"><firstName>richard</firstName><lastName>louapre</lastName><email>richard2.louapre@marklogic.com</email></author>'```  
 Get entity  
-```curl --anyauth --user public/admin:secret -XGET 192.168.1.99:9200/authors/get.xml?email=richard.louapre@marklogic.com -H 'Accept: application/xml'```  
+```curl --anyauth --user public/admin:secret -XGET 192.168.1.99:9200/authors/get.xml?email=richard2.louapre@marklogic.com -H 'Accept: application/xml'```  
